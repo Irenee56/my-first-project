@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Internship Logbook</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+/* HEADER */
+header {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: cyan;
+}
+
+/* PROFILE */
+.profile {
+    width: 120px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+/* PAGES */
+.page {
+    display: none;
+    padding: 20px;
+}
+
+.active {
+    display: block;
+}
+
+/* DAY CARDS */
+.day {
+    background: white;
+    margin: 15px 0;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 0 8px gray;
+}
+
+.day img {
+    width: 100%;
+    border-radius: 10px;
+}
+img{
+    border-radius: 50%;
+}
+</style>
+
+<script>
+function showPage(id) {
+    let pages = document.querySelectorAll('.page');
+    pages.forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Internship Logbook</h1>
+    <p><b>Name:</b> GATARI Irenée</p>
+    <img src="Screenshot 2026-04-21 100302.png">
+
+    <nav>
+        <a onclick="showPage('home')">Home</a>
+        <a onclick="showPage('week1')">Week 1</a>
+        <a onclick="showPage('week2')">Week 2</a>
+        <a onclick="showPage('week3')">Week 3</a>
+        <a onclick="showPage('week4')">Week 4</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="page active">
+    <h2>Welcome</h2>
+    <p>This logbook shows my internship in Embedded Systems and IoT.</p>
+</section>
+
+<!-- WEEK 1 -->
+<section id="week1" class="page">
+    <h2>Week 1</h2>
+
+    <div class="day">
+        <h3>Day 1: Embedded Systems</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Embedded_system.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 2: Microcontrollers</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Microcontroller.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 3: Arduino</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Arduino.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 4: LED Project</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/LED.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 5: Traffic Lights</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Traffic_lights.jpg">
+    </div>
+</section>
+
+<!-- WEEK 2 -->
+<section id="week2" class="page">
+    <h2>Week 2</h2>
+
+    <div class="day">
+        <h3>Day 1: IoT Introduction</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5a/Internet_of_Things.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 2: Sensors</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Sensor.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 3: Smart Irrigation</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Irrigation.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 4: Building System</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Electronics_lab.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 5: Testing</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Testing.jpg">
+    </div>
+</section>
+
+<!-- WEEK 3 -->
+<section id="week3" class="page">
+    <h2>Week 3</h2>
+
+    <div class="day">
+        <h3>Day 1: Blynk IoT</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/IoT_platform.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 2: Device Connection</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/WiFi_module.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 3: Monitoring</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4f/Smartphone.jpg">
+    </div>
+
+    <div class="day">
+        <h3>Day 4: HTML</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo.png">
+    </div>
+
+    <div class="day">
+        <h3>Day 5: CSS</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/CSS3_logo.png">
+    </div>
+</section>
+
+<!-- WEEK 4 -->
+<section id="week4" class="page">
+    <h2>Week 4</h2>
+    <p>Coming soon...</p>
+</section>
+
+</body>
+</html>
